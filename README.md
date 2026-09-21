@@ -9,7 +9,6 @@ Hi, I'm Daniel Púa (a.k.a. devploit), offensive security researcher from Cádiz
 
 - [JWTForge](https://jwtforge.com): decode, audit and break JWTs entirely in your browser. Six attack generators, zero requests sent.
 - [pwny.cc](https://pwny.cc): a curated payload repository for security researchers.
-- [x-utils](https://x-utils.com): twelve copy-paste console tools that pull metrics from X without paying for the API. Read-only, no server, no password.
 - [nomore403](https://github.com/devploit/nomore403): bypass 403/40X responses. 1.9k+ stars, and the reason many of you are here.
 
 🔎 **Research**
