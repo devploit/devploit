@@ -1,7 +1,4 @@
 ## Hey there! 🦊
-<a>
-  <img src="https://komarev.com/ghpvc/?username=devploit&style=for-the-badge&color=green" alt="View counter">
-</a>
 
 Hi, I'm Daniel Púa (a.k.a. devploit), offensive security researcher from Cádiz, Spain. I lead security at [Magnific](https://www.magnific.com/) and spend the rest of my time breaking things for a living: bug bounty, penetration testing and code review across web, mobile and APIs. Everything I publish ends up at [devploit.dev](https://devploit.dev).
 
