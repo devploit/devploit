@@ -14,8 +14,7 @@ Assigned CVEs across WordPress plugins and the Node.js ecosystem (adm-zip, decom
 
 🏁 **Competitive security**
 
-CTF player since 2017 with [SFPE](https://ctftime.org/team/227086), ex [ripp3rs](https://ctftime.org/team/50984). The full record of placements and podiums, solo and team, is at [devploit.dev/ctf](https://devploit.dev/ctf.html). Represented Spain in the European Cybersecurity Challenge (ECSC) and mentored the national team the year after. I also organise [Hack&Beers Málaga](https://hackandbeers.es/).
-
+CTF player since 2017 with [SFPE](https://ctftime.org/team/227086), ex [ripp3rs](https://ctftime.org/team/50984). The full record of placements and podiums, solo and team, is at [devploit.dev/ctf](https://devploit.dev/ctf.html). Represented Spain in the European Cybersecurity Challenge (ECSC) and mentored the national team the year after.
 Same mindset in all of it: _If it parses, it breaks._ 🧨
 
 👤 **Social / Content:**
@@ -29,8 +28,8 @@ Same mindset in all of it: _If it parses, it breaks._ 🧨
 🐛 **Bug Bounty:**
 
 [![HackerOne: devploit](https://img.shields.io/badge/-HackerOne-%23494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/devploit)
-[![Bugcrowd: devploit](https://img.shields.io/badge/-Bugcrowd-%23F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/devploit)
 [![Intigriti: devploit](https://img.shields.io/badge/-Intigriti-%23161A36?style=for-the-badge&logo=intigriti&logoColor=white)](https://app.intigriti.com/researcher/profile/devploit)
+[![Bugcrowd: devploit](https://img.shields.io/badge/-Bugcrowd-%23F26822?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/devploit)
 [![YesWeHack: devploit](https://img.shields.io/badge/-YesWeHack-%23212121?style=for-the-badge&logo=yeswehack&logoColor=white)](https://yeswehack.com/hunters/devploit)
 
 🛡️ **CTF & Security:**
